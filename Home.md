@@ -15,12 +15,11 @@ revise : 수정된 화면에 등록, 수정, 삭제 처리
 
 ## 배경 지식
 1. api란 무엇인가?
-1. 웹 표준(web standard)이란?
+1. 웹 표준(web standard)과 웹 접근성
 1. html5의 등장 배경과 특징
 1. ajax 란 무엇인가?
 1. 크로스 브라우징이란?
-1. 웹 접근성이란?
-
+1. RESTful 이란 무엇인가?
 
 ## 동영상 강의(밴드)
 1. Git-SceneBuilder
